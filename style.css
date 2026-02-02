@@ -1,0 +1,38 @@
+.okay {
+    color: blue;
+    color: #C71585;
+}
+
+.done {
+    color: cadetblue;
+    font-weight: bolder;
+    font-family: Bitcount Single; 
+    font-size: large;
+}
+
+.view {
+    color: brown;
+    font-size: larger;
+    font-family: Bitcount Single;
+}
+
+* {
+    background-color: darkgoldenrod;
+}
+
+.obs {
+    color: blueviolet;
+    font-size: larger;
+    font-weight: lighter;
+    font-style: italic;
+}
+
+.format {
+   text-decoration: line-through;
+}
+
+.bbb {
+    color: chartreuse;
+    font-family: "Playwrite IN Guides";
+}
+
